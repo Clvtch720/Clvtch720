@@ -3,10 +3,10 @@
   <text x="24" y="38" fill="#38BDF8" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700">Clvtch720 · GitHub Activity</text>
   <g fill="#CBD5E1" font-family="Segoe UI, sans-serif" font-size="13">
     <text x="24" y="78" fill="#94A3B8">Total Stars</text><text x="199" y="78" text-anchor="end" font-weight="700" fill="#F8FAFC">31</text>
-    <text x="24" y="116" fill="#94A3B8">Commits</text><text x="199" y="116" text-anchor="end" font-weight="700" fill="#F8FAFC">1111</text>
-    <text x="24" y="154" fill="#94A3B8">Pull Requests</text><text x="199" y="154" text-anchor="end" font-weight="700" fill="#F8FAFC">365</text>
-    <text x="264" y="78" fill="#94A3B8">Issues</text><text x="439" y="78" text-anchor="end" font-weight="700" fill="#F8FAFC">13</text>
-    <text x="264" y="116" fill="#94A3B8">Public Repositories</text><text x="439" y="116" text-anchor="end" font-weight="700" fill="#F8FAFC">21</text>
+    <text x="24" y="116" fill="#94A3B8">Commits</text><text x="199" y="116" text-anchor="end" font-weight="700" fill="#F8FAFC">1133</text>
+    <text x="24" y="154" fill="#94A3B8">Pull Requests</text><text x="199" y="154" text-anchor="end" font-weight="700" fill="#F8FAFC">372</text>
+    <text x="264" y="78" fill="#94A3B8">Issues</text><text x="439" y="78" text-anchor="end" font-weight="700" fill="#F8FAFC">14</text>
+    <text x="264" y="116" fill="#94A3B8">Public Repositories</text><text x="439" y="116" text-anchor="end" font-weight="700" fill="#F8FAFC">22</text>
     <text x="264" y="154" fill="#94A3B8">Followers</text><text x="439" y="154" text-anchor="end" font-weight="700" fill="#F8FAFC">2</text>
   </g>
   <line x1="24" y1="205" x2="496" y2="205" stroke="#1E293B"/>
