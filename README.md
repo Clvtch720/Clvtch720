@@ -75,7 +75,7 @@ I enjoy turning complex ideas into practical, scalable solutions.
 <p align="center">
   <img
     src="https://ghstats.dev/api/card?username=Clvtch720&show_icons=true&hide_border=true&theme=transparent&v=2"
-    alt="GitHub Statistics"
+    alt="GitHub Statistics in details"
   />
 </p>
 
