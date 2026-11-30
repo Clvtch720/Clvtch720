@@ -117,7 +117,7 @@ I enjoy turning complex ideas into practical, scalable solutions.
 I'm open to collaborating with startup founders, developers, and teams building innovative products.
 
 <p align="center">
-  <a href="https://github.com/UglyBeast906">
+  <a href="https://github.com/Clvtch720">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" />
   </a>
   <!-- Replace with your actual LinkedIn profile URL -->
