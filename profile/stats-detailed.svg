@@ -2,9 +2,9 @@
   <rect width="520" height="300" rx="8" fill="#0B1220" stroke="#1E293B"/>
   <text x="24" y="38" fill="#38BDF8" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700">Clvtch720 · GitHub Activity</text>
   <g fill="#CBD5E1" font-family="Segoe UI, sans-serif" font-size="13">
-    <text x="24" y="78" fill="#94A3B8">Total Stars</text><text x="199" y="78" text-anchor="end" font-weight="700" fill="#F8FAFC">31</text>
-    <text x="24" y="116" fill="#94A3B8">Commits</text><text x="199" y="116" text-anchor="end" font-weight="700" fill="#F8FAFC">1300</text>
-    <text x="24" y="154" fill="#94A3B8">Pull Requests</text><text x="199" y="154" text-anchor="end" font-weight="700" fill="#F8FAFC">430</text>
+    <text x="24" y="78" fill="#94A3B8">Total Stars</text><text x="199" y="78" text-anchor="end" font-weight="700" fill="#F8FAFC">30</text>
+    <text x="24" y="116" fill="#94A3B8">Commits</text><text x="199" y="116" text-anchor="end" font-weight="700" fill="#F8FAFC">1389</text>
+    <text x="24" y="154" fill="#94A3B8">Pull Requests</text><text x="199" y="154" text-anchor="end" font-weight="700" fill="#F8FAFC">466</text>
     <text x="264" y="78" fill="#94A3B8">Issues</text><text x="439" y="78" text-anchor="end" font-weight="700" fill="#F8FAFC">14</text>
     <text x="264" y="116" fill="#94A3B8">Public Repositories</text><text x="439" y="116" text-anchor="end" font-weight="700" fill="#F8FAFC">23</text>
     <text x="264" y="154" fill="#94A3B8">Followers</text><text x="439" y="154" text-anchor="end" font-weight="700" fill="#F8FAFC">2</text>
@@ -15,7 +15,7 @@
   <g font-family="Segoe UI, sans-serif">
     <text x="220" y="224" fill="#94A3B8" font-size="12">This week</text><text x="220" y="244" fill="#F8FAFC" font-size="16" font-weight="700">0</text>
     <text x="300" y="224" fill="#94A3B8" font-size="12">Weekly trend</text><text x="300" y="244" fill="#22C55E" font-size="16" font-weight="700">0</text>
-    <text x="390" y="224" fill="#94A3B8" font-size="12">Avg / day</text><text x="390" y="244" fill="#F8FAFC" font-size="16" font-weight="700">4.9</text>
+    <text x="390" y="224" fill="#94A3B8" font-size="12">Avg / day</text><text x="390" y="244" fill="#F8FAFC" font-size="16" font-weight="700">5.2</text>
   </g>
   <g font-family="Segoe UI, sans-serif">
     <text x="24" y="276" fill="#94A3B8" font-size="12">Active day</text><text x="24" y="293" fill="#F8FAFC" font-size="14" font-weight="700">Tuesday</text>
