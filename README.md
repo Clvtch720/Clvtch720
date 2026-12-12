@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./profile/header.svg" alt="Clvtch720 — Full-Stack AI Engineer, AI Product Builder, and Automation Developer" width="100%" />
+  <img src="./profile/header.svg" alt="Abstract dark blue and violet banner with a geometric network motif" width="100%" />
 
   <h1>Clvtch720</h1>
   <p><strong>Full-Stack AI Engineer | AI Product Builder | Automation Developer</strong></p>
@@ -8,6 +8,17 @@
     <a href="https://github.com/Clvtch720">GitHub Profile</a>
     &nbsp;·&nbsp;
     <a href="https://github.com/Clvtch720/Clvtch720">Profile Repository</a>
+  </p>
+  <p>
+    <a href="#about-me">About</a>
+    &nbsp;·&nbsp;
+    <a href="#technology-stack">Stack</a>
+    &nbsp;·&nbsp;
+    <a href="#featured-projects">Projects</a>
+    &nbsp;·&nbsp;
+    <a href="#github-statistics">Activity</a>
+    &nbsp;·&nbsp;
+    <a href="#contact">Contact</a>
   </p>
   <p>
     <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
@@ -25,45 +36,80 @@ I build practical software across AI engineering, full-stack product development
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222222)
-![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+<table align="center" border="0" cellpadding="0" cellspacing="8">
+  <tr>
+    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/python.svg?color=%23E6EDF3" width="32" height="32" alt="Python logo"></td>
+    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/typescript.svg?color=%23E6EDF3" width="32" height="32" alt="TypeScript logo"></td>
+    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/javascript.svg?color=%23E6EDF3" width="32" height="32" alt="JavaScript logo"></td>
+    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/mdi/database.svg?color=%23E6EDF3" width="32" height="32" alt="SQL database icon"></td>
+  </tr>
+  <tr><td align="center"><sub>Python</sub></td><td align="center"><sub>TypeScript</sub></td><td align="center"><sub>JavaScript</sub></td><td align="center"><sub>SQL</sub></td></tr>
+</table>
 
 **Frontend**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=next.js&logoColor=white)
+<table align="center" border="0" cellpadding="0" cellspacing="8">
+  <tr>
+    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/react.svg?color=%23E6EDF3" width="32" height="32" alt="React logo"></td>
+    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/nextdotjs.svg?color=%23E6EDF3" width="32" height="32" alt="Next.js logo"></td>
+  </tr>
+  <tr><td align="center"><sub>React</sub></td><td align="center"><sub>Next.js</sub></td></tr>
+</table>
 
 **Backend**
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+<table align="center" border="0" cellpadding="0" cellspacing="8">
+  <tr>
+    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/fastapi.svg?color=%23E6EDF3" width="32" height="32" alt="FastAPI logo"></td>
+    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/nodedotjs.svg?color=%23E6EDF3" width="32" height="32" alt="Node.js logo"></td>
+  </tr>
+  <tr><td align="center"><sub>FastAPI</sub></td><td align="center"><sub>Node.js</sub></td></tr>
+</table>
 
 **AI Engineering**
 
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-4B6BFB?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-6D5EF8?style=flat-square)
+<table align="center" border="0" cellpadding="0" cellspacing="8">
+  <tr>
+    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/openai.svg?color=%23E6EDF3" width="32" height="32" alt="OpenAI logo"></td>
+    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/langchain.svg?color=%23E6EDF3" width="32" height="32" alt="LangChain logo"></td>
+    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/langgraph.svg?color=%23E6EDF3" width="32" height="32" alt="LangGraph logo"></td>
+    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/mdi/database-search.svg?color=%23E6EDF3" width="32" height="32" alt="RAG search icon"></td>
+  </tr>
+  <tr><td align="center"><sub>OpenAI</sub></td><td align="center"><sub>LangChain</sub></td><td align="center"><sub>LangGraph</sub></td><td align="center"><sub>RAG</sub></td></tr>
+</table>
 
 **Automation**
 
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![Webhooks](https://img.shields.io/badge/Webhooks-465FFF?style=flat-square)
-![API integrations](https://img.shields.io/badge/API_Integrations-7C3AED?style=flat-square)
+<table align="center" border="0" cellpadding="0" cellspacing="8">
+  <tr>
+    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/n8n.svg?color=%23E6EDF3" width="32" height="32" alt="n8n logo"></td>
+    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/mdi/webhook.svg?color=%23E6EDF3" width="32" height="32" alt="Webhook icon"></td>
+    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/mdi/api.svg?color=%23E6EDF3" width="32" height="32" alt="API integration icon"></td>
+  </tr>
+  <tr><td align="center"><sub>n8n</sub></td><td align="center"><sub>Webhooks</sub></td><td align="center"><sub>API integrations</sub></td></tr>
+</table>
 
 **Database**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+<table align="center" border="0" cellpadding="0" cellspacing="8">
+  <tr>
+    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/postgresql.svg?color=%23E6EDF3" width="32" height="32" alt="PostgreSQL logo"></td>
+    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/supabase.svg?color=%23E6EDF3" width="32" height="32" alt="Supabase logo"></td>
+    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/prisma.svg?color=%23E6EDF3" width="32" height="32" alt="Prisma logo"></td>
+  </tr>
+  <tr><td align="center"><sub>PostgreSQL</sub></td><td align="center"><sub>Supabase</sub></td><td align="center"><sub>Prisma</sub></td></tr>
+</table>
 
 **DevOps**
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-111111?style=flat-square&logo=vercel&logoColor=white)
+<table align="center" border="0" cellpadding="0" cellspacing="8">
+  <tr>
+    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/docker.svg?color=%23E6EDF3" width="32" height="32" alt="Docker logo"></td>
+    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/git.svg?color=%23E6EDF3" width="32" height="32" alt="Git logo"></td>
+    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/vercel.svg?color=%23E6EDF3" width="32" height="32" alt="Vercel logo"></td>
+  </tr>
+  <tr><td align="center"><sub>Docker</sub></td><td align="center"><sub>Git</sub></td><td align="center"><sub>Vercel</sub></td></tr>
+</table>
 
 ## Featured Projects
 
@@ -71,59 +117,69 @@ I build practical software across AI engineering, full-stack product development
 
 A full-stack document question-answering app with a FastAPI RAG backend and a Next.js chat interface.
 
-**Technical highlights:** multi-format document ingestion, hybrid vector and keyword retrieval, reranking, a LangGraph answer workflow, streamed responses with citations, Supabase-backed sessions, and response evaluation.
+**Highlights:** multi-format document ingestion, hybrid vector and keyword retrieval, reranking, a LangGraph answer workflow, streamed responses with citations, Supabase-backed sessions, and response evaluation.
 
-**Stack:** Python, FastAPI, Next.js, React, TypeScript, LangChain, LangGraph, PostgreSQL, Supabase, Pinecone, Google Gemini.
+**Stack** · Python · FastAPI · Next.js · React · TypeScript · LangChain · LangGraph · PostgreSQL · Supabase · Pinecone · Gemini
 
 ### [SaaS Dashboard](https://github.com/Clvtch720/saas_dashboard)
 
 A self-hosted dashboard for digital products and subscriptions, with payment, customer, and product management.
 
-**Technical highlights:** Stripe checkout and subscriptions, analytics, a REST API and MCP server, protected content delivery, Supabase Row Level Security, and included n8n workflows for sales reporting, webhook handling, and customer automations.
+**Highlights:** Stripe checkout and subscriptions, product analytics, REST and MCP APIs, protected content delivery, Supabase Row Level Security, and bundled n8n workflows for sales, webhooks, and customer follow-up.
 
-**Stack:** Next.js, React, TypeScript, Supabase, PostgreSQL, Stripe, Docker, n8n.
+**Stack** · Next.js · React · TypeScript · Supabase · PostgreSQL · Stripe · Docker · n8n
 
-<a href="https://github.com/Clvtch720/saas_dashboard">
-  <img src="https://raw.githubusercontent.com/Clvtch720/saas_dashboard/f49aa89fcc20ef39b25a4eb24f8556ed6f28f3cd/admin-panel/public/screenshots/dashboard.png" alt="SaaS Dashboard admin interface showing product navigation and sales analytics" width="100%" />
-</a>
+<details>
+  <summary>View dashboard screenshot</summary>
+  <p align="center">
+    <a href="https://github.com/Clvtch720/saas_dashboard">
+      <img src="https://raw.githubusercontent.com/Clvtch720/saas_dashboard/f49aa89fcc20ef39b25a4eb24f8556ed6f28f3cd/admin-panel/public/screenshots/dashboard.png" alt="SaaS Dashboard admin interface showing product navigation and sales analytics" width="760" loading="lazy" />
+    </a>
+  </p>
+</details>
 
 ### [AI Workflow Automation — Nodify](https://github.com/Clvtch720/nodify-ai-workflow)
 
 A visual workflow platform for creating, running, and debugging automations with AI capabilities.
 
-**Technical highlights:** drag-and-drop workflow editor, custom nodes, AI agent and text-generation nodes, webhook and scheduled execution, Firebase authentication and storage, and execution history with node-level debugging.
+**Highlights:** drag-and-drop workflow editor, configurable custom nodes, AI agent and text-generation nodes, webhook and scheduled runs, and execution history with node-level debugging.
 
-**Stack:** Next.js, React, TypeScript, React Flow, Firebase, Firebase Genkit, Google Gemini, SQLite.
+**Stack** · Next.js · React · TypeScript · React Flow · Firebase · Genkit · Gemini · SQLite
 
 ### [Portfolio Platform](https://github.com/Clvtch720/my-portfolio)
 
 A portfolio and content-management platform with public case studies and a protected admin dashboard.
 
-**Technical highlights:** responsive project pages, profile and project management, authentication, PostgreSQL persistence, and an AI-powered portfolio chat.
+**Highlights:** responsive case-study pages, protected content management, PostgreSQL persistence, and an AI-powered portfolio chat.
 
-**Stack:** Next.js, React, TypeScript, PostgreSQL, Prisma, OpenAI-compatible APIs, Docker, Vercel.
+**Stack** · Next.js · React · TypeScript · PostgreSQL · Prisma · OpenAI-compatible APIs · Docker · Vercel
 
-<a href="https://github.com/Clvtch720/my-portfolio">
-  <img src="https://raw.githubusercontent.com/Clvtch720/my-portfolio/04ec5e6d85d3f0823315d99355e7851e43f07191/public/projects/portfolio.png" alt="Portfolio project preview from the portfolio platform repository" width="100%" />
-</a>
+<details>
+  <summary>View portfolio screenshot</summary>
+  <p align="center">
+    <a href="https://github.com/Clvtch720/my-portfolio">
+      <img src="https://raw.githubusercontent.com/Clvtch720/my-portfolio/04ec5e6d85d3f0823315d99355e7851e43f07191/public/projects/portfolio.png" alt="Portfolio project preview from the portfolio platform repository" width="760" loading="lazy" />
+    </a>
+  </p>
+</details>
 
 ### [Model Portfolio](https://github.com/Clvtch720/model-portfolio)
 
 A portfolio and booking platform with media galleries, customer access, and payment operations.
 
-**Technical highlights:** model profiles and booking requests, authenticated content management, PayPal checkout and webhooks, USDT payment verification, and an OpenRouter-powered assistant.
+**Highlights:** model profiles and booking requests, authenticated content management, PayPal checkout and webhooks, USDT payment verification, and an OpenRouter-powered assistant.
 
-**Stack:** Next.js, React, TypeScript, PostgreSQL, Prisma, PayPal, OpenRouter, AWS-compatible object storage.
+**Stack** · Next.js · React · TypeScript · PostgreSQL · Prisma · PayPal · OpenRouter · AWS-compatible storage
 
 ## GitHub Statistics
 
-The card below is generated from GitHub's GraphQL API on pushes to `main` and every six hours. Stars and repository counts cover public repositories; contribution metrics cover the trailing 12 months and are not lifetime totals. The contribution counters reflect activity GitHub exposes through its contribution API.
+Generated from GitHub's GraphQL API on pushes to `main` and every six hours. Stars and repository counts cover public repositories; commits, pull requests, issues, and contributions are rolling 12-month counts.
 
 <p align="center">
   <img src="./profile/stats-detailed.svg" alt="GitHub statistics: public repository stars and count, plus commits, pull requests, issues, and total contributions over the past 12 months" width="100%" />
 </p>
 
-If the card still says **Refresh pending**, run the **Update Detailed GitHub Statistics** workflow once from the repository's Actions tab. If the generated card is unavailable, [view my public GitHub profile and contribution history](https://github.com/Clvtch720).
+If the card says **Refresh pending**, [run the statistics workflow](https://github.com/Clvtch720/Clvtch720/actions/workflows/detailed-github-stats.yml). Otherwise, [view my public GitHub profile](https://github.com/Clvtch720).
 
 ## Contribution Activity
 
@@ -131,7 +187,7 @@ If the card still says **Refresh pending**, run the **Update Detailed GitHub Sta
   <img src="./profile/contribution-activity.svg" alt="Clvtch720's GitHub contribution activity over the past 12 months, in a dark blue and purple theme" width="100%" />
 </p>
 
-This borderless graph is generated from GitHub's contribution calendar by the stats workflow. The hosted activity-graph endpoint returned HTTP 402 during validation, so a repository-generated SVG avoids depending on that unavailable service. GitHub does not provide a stable, documented embed URL for its native profile graph; [view the native contribution history on my profile](https://github.com/Clvtch720) if the generated graph is unavailable.
+This borderless graph is generated from GitHub's contribution calendar by the stats workflow, avoiding reliance on an unavailable hosted graph service. GitHub does not provide a stable, documented embed URL for its native graph; [view my profile](https://github.com/Clvtch720) if the generated image is unavailable.
 
 ## Contribution Snake
 
@@ -146,6 +202,8 @@ If the generated image is unavailable, view the [native GitHub contribution hist
 
 ## Contact
 
-- [GitHub Profile](https://github.com/Clvtch720)
+For project inquiries and collaboration, find me on [GitHub](https://github.com/Clvtch720).
 
-## Build. Automate. Innovate.
+---
+
+<p align="center"><strong>Build. Automate. Innovate.</strong></p>
