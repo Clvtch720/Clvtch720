@@ -30,104 +30,46 @@
 
 ## About Me
 
-I build practical software across AI engineering, full-stack product development, and business process automation. My interests include intelligent applications, SaaS architecture, backend APIs, AI agents and LLMs, retrieval-augmented generation (RAG), and workflow automation.
+I build end-to-end web products, from Python and FastAPI services to React and TypeScript interfaces. My work spans AI-powered applications, LLM integrations, RAG and agent workflows, SaaS architecture, and business automation with n8n and APIs, with a focus on practical features and maintainable systems.
 
 ## Technology Stack
 
-**Languages**
+**Languages:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222222) ![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square)
 
-<table align="center" border="0" cellpadding="0" cellspacing="8">
-  <tr>
-    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/python.svg?color=%23E6EDF3" width="32" height="32" alt="Python logo"></td>
-    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/typescript.svg?color=%23E6EDF3" width="32" height="32" alt="TypeScript logo"></td>
-    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/javascript.svg?color=%23E6EDF3" width="32" height="32" alt="JavaScript logo"></td>
-    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/mdi/database.svg?color=%23E6EDF3" width="32" height="32" alt="SQL database icon"></td>
-  </tr>
-  <tr><td align="center"><sub>Python</sub></td><td align="center"><sub>TypeScript</sub></td><td align="center"><sub>JavaScript</sub></td><td align="center"><sub>SQL</sub></td></tr>
-</table>
+**Frontend:** ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=next.js&logoColor=white)
 
-**Frontend**
+**Backend:** ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
-<table align="center" border="0" cellpadding="0" cellspacing="8">
-  <tr>
-    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/react.svg?color=%23E6EDF3" width="32" height="32" alt="React logo"></td>
-    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/nextdotjs.svg?color=%23E6EDF3" width="32" height="32" alt="Next.js logo"></td>
-  </tr>
-  <tr><td align="center"><sub>React</sub></td><td align="center"><sub>Next.js</sub></td></tr>
-</table>
+**AI Engineering:** ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-4B6BFB?style=flat-square&logo=langgraph&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-6D5EF8?style=flat-square)
 
-**Backend**
+**Automation:** ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) ![Webhooks](https://img.shields.io/badge/Webhooks-465FFF?style=flat-square) ![API Integrations](https://img.shields.io/badge/API_Integrations-7C3AED?style=flat-square)
 
-<table align="center" border="0" cellpadding="0" cellspacing="8">
-  <tr>
-    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/fastapi.svg?color=%23E6EDF3" width="32" height="32" alt="FastAPI logo"></td>
-    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/nodedotjs.svg?color=%23E6EDF3" width="32" height="32" alt="Node.js logo"></td>
-  </tr>
-  <tr><td align="center"><sub>FastAPI</sub></td><td align="center"><sub>Node.js</sub></td></tr>
-</table>
+**Database:** ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 
-**AI Engineering**
-
-<table align="center" border="0" cellpadding="0" cellspacing="8">
-  <tr>
-    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/openai.svg?color=%23E6EDF3" width="32" height="32" alt="OpenAI logo"></td>
-    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/langchain.svg?color=%23E6EDF3" width="32" height="32" alt="LangChain logo"></td>
-    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/langgraph.svg?color=%23E6EDF3" width="32" height="32" alt="LangGraph logo"></td>
-    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/mdi/database-search.svg?color=%23E6EDF3" width="32" height="32" alt="RAG search icon"></td>
-  </tr>
-  <tr><td align="center"><sub>OpenAI</sub></td><td align="center"><sub>LangChain</sub></td><td align="center"><sub>LangGraph</sub></td><td align="center"><sub>RAG</sub></td></tr>
-</table>
-
-**Automation**
-
-<table align="center" border="0" cellpadding="0" cellspacing="8">
-  <tr>
-    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/n8n.svg?color=%23E6EDF3" width="32" height="32" alt="n8n logo"></td>
-    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/mdi/webhook.svg?color=%23E6EDF3" width="32" height="32" alt="Webhook icon"></td>
-    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/mdi/api.svg?color=%23E6EDF3" width="32" height="32" alt="API integration icon"></td>
-  </tr>
-  <tr><td align="center"><sub>n8n</sub></td><td align="center"><sub>Webhooks</sub></td><td align="center"><sub>API integrations</sub></td></tr>
-</table>
-
-**Database**
-
-<table align="center" border="0" cellpadding="0" cellspacing="8">
-  <tr>
-    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/postgresql.svg?color=%23E6EDF3" width="32" height="32" alt="PostgreSQL logo"></td>
-    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/supabase.svg?color=%23E6EDF3" width="32" height="32" alt="Supabase logo"></td>
-    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/prisma.svg?color=%23E6EDF3" width="32" height="32" alt="Prisma logo"></td>
-  </tr>
-  <tr><td align="center"><sub>PostgreSQL</sub></td><td align="center"><sub>Supabase</sub></td><td align="center"><sub>Prisma</sub></td></tr>
-</table>
-
-**DevOps**
-
-<table align="center" border="0" cellpadding="0" cellspacing="8">
-  <tr>
-    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/docker.svg?color=%23E6EDF3" width="32" height="32" alt="Docker logo"></td>
-    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/git.svg?color=%23E6EDF3" width="32" height="32" alt="Git logo"></td>
-    <td align="center" width="64" height="64" bgcolor="#111827"><img src="https://api.iconify.design/simple-icons/vercel.svg?color=%23E6EDF3" width="32" height="32" alt="Vercel logo"></td>
-  </tr>
-  <tr><td align="center"><sub>Docker</sub></td><td align="center"><sub>Git</sub></td><td align="center"><sub>Vercel</sub></td></tr>
-</table>
+**DevOps:** ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-111111?style=flat-square&logo=vercel&logoColor=white)
 
 ## Featured Projects
 
 ### [Document RAG System](https://github.com/Clvtch720/doc-rag-system)
 
-A full-stack document question-answering app with a FastAPI RAG backend and a Next.js chat interface.
+A full-stack document Q&A application with a FastAPI backend and Next.js frontend. It retrieves and reranks document passages, then streams citation-backed answers through a LangGraph workflow.
 
-**Highlights:** multi-format document ingestion, hybrid vector and keyword retrieval, reranking, a LangGraph answer workflow, streamed responses with citations, Supabase-backed sessions, and response evaluation.
+- Multi-format document ingestion with Pinecone vector search and PostgreSQL full-text retrieval.
+- Reranking, retrieval grading, and query retries in the LangGraph answer workflow.
+- Server-sent event responses with inline citations, persistent sessions, and response evaluation.
 
-**Stack** · Python · FastAPI · Next.js · React · TypeScript · LangChain · LangGraph · PostgreSQL · Supabase · Pinecone · Gemini
+**Stack:** Python · FastAPI · Next.js · React · TypeScript · LangChain · LangGraph · PostgreSQL · Supabase · Pinecone · Google Gemini
 
 ### [SaaS Dashboard](https://github.com/Clvtch720/saas_dashboard)
 
-A self-hosted dashboard for digital products and subscriptions, with payment, customer, and product management.
+A self-hosted SaaS for digital products and subscriptions, combining storefront checkout with product, customer, and revenue management.
 
-**Highlights:** Stripe checkout and subscriptions, product analytics, REST and MCP APIs, protected content delivery, Supabase Row Level Security, and bundled n8n workflows for sales, webhooks, and customer follow-up.
+- Stripe checkout for one-time purchases and recurring subscriptions; product, pricing, customer, and refund management.
+- Revenue and product analytics, protected content delivery, and license validation.
+- REST/OpenAPI and MCP APIs, with Supabase PostgreSQL, authentication, and Row Level Security.
+- Ready-made n8n workflows for sales reporting, lead follow-up, invoices, and webhook handling.
 
-**Stack** · Next.js · React · TypeScript · Supabase · PostgreSQL · Stripe · Docker · n8n
+**Stack:** Next.js · React · TypeScript · Supabase · PostgreSQL · Stripe · Vitest · Playwright
 
 <details>
   <summary>View dashboard screenshot</summary>
@@ -138,38 +80,27 @@ A self-hosted dashboard for digital products and subscriptions, with payment, cu
   </p>
 </details>
 
-### [AI Workflow Automation — Nodify](https://github.com/Clvtch720/nodify-ai-workflow)
+### [Nodify AI Workflow](https://github.com/Clvtch720/nodify-ai-workflow)
 
-A visual workflow platform for creating, running, and debugging automations with AI capabilities.
+A visual workflow platform built around a React Flow canvas, configurable nodes, and AI-powered workflow steps.
 
-**Highlights:** drag-and-drop workflow editor, configurable custom nodes, AI agent and text-generation nodes, webhook and scheduled runs, and execution history with node-level debugging.
+- Drag-and-drop workflows with triggers, actions, logic, loops, and HTTP nodes.
+- Custom node builder plus AI agent, text-generation, memory, and AI tool nodes.
+- Webhook, scheduled, and manual execution with history and node-level debugging.
+- Firebase Authentication, Firestore, and credential storage with user-scoped security rules.
 
-**Stack** · Next.js · React · TypeScript · React Flow · Firebase · Genkit · Gemini · SQLite
+**Stack:** Next.js · React · TypeScript · React Flow · Firebase · Genkit · Google Gemini · SQLite
 
-### [Portfolio Platform](https://github.com/Clvtch720/my-portfolio)
+### [Ecommerce Platform](https://github.com/Clvtch720/ecommerce-platform)
 
-A portfolio and content-management platform with public case studies and a protected admin dashboard.
+A full-stack ecommerce application for product management, catalog imports, carts, checkout, and orders, built with a FastAPI backend and React frontend.
 
-**Highlights:** responsive case-study pages, protected content management, PostgreSQL persistence, and an AI-powered portfolio chat.
+- Clean Architecture backend with PostgreSQL, SQLAlchemy, and Alembic migrations.
+- Product search, server-side pagination, and CSV import with validation and row-level results.
+- Cart and checkout APIs with server-calculated totals, simulated payments, and idempotent order creation.
+- OpenAPI documentation and unit, integration, and API test suites; Docker Compose for local development.
 
-**Stack** · Next.js · React · TypeScript · PostgreSQL · Prisma · OpenAI-compatible APIs · Docker · Vercel
-
-<details>
-  <summary>View portfolio screenshot</summary>
-  <p align="center">
-    <a href="https://github.com/Clvtch720/my-portfolio">
-      <img src="https://raw.githubusercontent.com/Clvtch720/my-portfolio/04ec5e6d85d3f0823315d99355e7851e43f07191/public/projects/portfolio.png" alt="Portfolio project preview from the portfolio platform repository" width="760" loading="lazy" />
-    </a>
-  </p>
-</details>
-
-### [Model Portfolio](https://github.com/Clvtch720/model-portfolio)
-
-A portfolio and booking platform with media galleries, customer access, and payment operations.
-
-**Highlights:** model profiles and booking requests, authenticated content management, PayPal checkout and webhooks, USDT payment verification, and an OpenRouter-powered assistant.
-
-**Stack** · Next.js · React · TypeScript · PostgreSQL · Prisma · PayPal · OpenRouter · AWS-compatible storage
+**Stack:** Python · FastAPI · SQLAlchemy · React · TypeScript · PostgreSQL · Alembic · Docker · Pytest · Vitest
 
 ## GitHub Statistics
 
