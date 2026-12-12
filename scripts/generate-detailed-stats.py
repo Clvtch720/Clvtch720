@@ -20,7 +20,7 @@ period_start = (now - timedelta(days=365)).isoformat()
 query = """
 query($username: String!, $from: DateTime!, $after: String) {
   user(login: $username) {
-    repositories(first: 100, after: $after, ownerAffiliations: OWNER, privacy: PUBLIC, isFork: false) {
+    repositories(first: 100, after: $after, ownerAffiliations: OWNER, privacy: PUBLIC) {
       totalCount
       nodes {
         stargazerCount
@@ -36,7 +36,6 @@ query($username: String!, $from: DateTime!, $after: String) {
         hasNextPage
       }
     }
-    followers { totalCount }
     contributionsCollection(from: $from) {
       contributionCalendar {
         totalContributions
@@ -131,57 +130,81 @@ def text(value):
     return str(value).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
 rows = [
-    ("Total Stars", star_count),
-    ("Commits", collection["totalCommitContributions"]),
-    ("Pull Requests", collection["totalPullRequestContributions"]),
-    ("Issues", collection["totalIssueContributions"]),
-    ("Public Repositories", user["repositories"]["totalCount"]),
-    ("Followers", user["followers"]["totalCount"]),
+    ("Stars across public repos", star_count),
+    ("Public repositories", user["repositories"]["totalCount"]),
+    ("Commits (12 mo)", collection["totalCommitContributions"]),
+    ("Pull requests (12 mo)", collection["totalPullRequestContributions"]),
+    ("Issues (12 mo)", collection["totalIssueContributions"]),
+    ("Contributions (12 mo)", calendar["totalContributions"]),
 ]
 
-week_values = [day["contributionCount"] for day in days[-14:]]
-max_week = max(week_values or [1])
-bar_width = 7
-bar_gap = 4
-bars = []
-for index, count in enumerate(week_values):
-    height = max(3, round(count / max(max_week, 1) * 38))
-    x = 35 + index * (bar_width + bar_gap)
-    y = 248 - height
-    bars.append(f'<rect x="{x}" y="{y}" width="{bar_width}" height="{height}" rx="2" fill="#60A5FA"/>')
-
-svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="520" height="300" viewBox="0 0 520 300" role="img" aria-label="Detailed GitHub statistics for {USERNAME}">
-  <rect width="520" height="300" rx="8" fill="#0B1220" stroke="#1E293B"/>
-  <text x="24" y="38" fill="#38BDF8" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700">{USERNAME} · GitHub Activity</text>
-  <g fill="#CBD5E1" font-family="Segoe UI, sans-serif" font-size="13">
+svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="520" height="190" viewBox="0 0 520 190" role="img" aria-label="Public GitHub statistics for {USERNAME}; contribution totals cover the past 12 months">
+  <rect width="520" height="190" rx="10" fill="#0B1220" stroke="#1E293B"/>
+  <text x="24" y="36" fill="#38BDF8" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700">{USERNAME} · GitHub Activity</text>
+  <line x1="24" y1="52" x2="496" y2="52" stroke="#1E293B"/>
+  <g fill="#CBD5E1" font-family="Segoe UI, sans-serif" font-size="12">
 '''
 for index, (label, value) in enumerate(rows):
     column = index // 3
     row = index % 3
     x = 24 + column * 240
-    y = 78 + row * 38
-    svg += f'    <text x="{x}" y="{y}" fill="#94A3B8">{text(label)}</text><text x="{x + 175}" y="{y}" text-anchor="end" font-weight="700" fill="#F8FAFC">{text(value)}</text>\n'
+    y = 82 + row * 34
+    svg += f'    <text x="{x}" y="{y}" fill="#94A3B8">{text(label)}</text><text x="{x + 216}" y="{y}" text-anchor="end" font-weight="700" fill="#F8FAFC">{text(value)}</text>\n'
 
-svg += f'''  </g>
-  <line x1="24" y1="205" x2="496" y2="205" stroke="#1E293B"/>
-  <text x="24" y="224" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="12">Last 14 days</text>
-  {''.join(bars)}
-  <g font-family="Segoe UI, sans-serif">
-    <text x="220" y="224" fill="#94A3B8" font-size="12">This week</text><text x="220" y="244" fill="#F8FAFC" font-size="16" font-weight="700">{current_week}</text>
-    <text x="300" y="224" fill="#94A3B8" font-size="12">Weekly trend</text><text x="300" y="244" fill="#22C55E" font-size="16" font-weight="700">{trend_text}</text>
-    <text x="390" y="224" fill="#94A3B8" font-size="12">Avg / day</text><text x="390" y="244" fill="#F8FAFC" font-size="16" font-weight="700">{average:.1f}</text>
-  </g>
-  <g font-family="Segoe UI, sans-serif">
-    <text x="24" y="276" fill="#94A3B8" font-size="12">Active day</text><text x="24" y="293" fill="#F8FAFC" font-size="14" font-weight="700">{text(active_day)}</text>
-    <text x="220" y="276" fill="#94A3B8" font-size="12">Current streak</text><text x="220" y="293" fill="#F8FAFC" font-size="14" font-weight="700">{streak} days</text>
-    <text x="390" y="276" fill="#94A3B8" font-size="12">Activity grade</text><text x="390" y="293" fill="#38BDF8" font-size="18" font-weight="800">{grade}</text>
-  </g>
+svg += '''  </g>
 </svg>
 '''
 
 os.makedirs("profile", exist_ok=True)
 with open("profile/stats-detailed.svg", "w", encoding="utf-8") as file:
     file.write(svg)
+
+chart_x = 40
+chart_width = 1120
+chart_top = 54
+chart_bottom = 174
+chart_height = chart_bottom - chart_top
+max_daily_contributions = max(
+    (day["contributionCount"] for day in days),
+    default=1,
+)
+day_step = chart_width / max(len(days), 1)
+activity_bars = []
+month_labels = []
+for index, day in enumerate(days):
+    x = chart_x + index * day_step
+    count = day["contributionCount"]
+    bar_height = count / max(max_daily_contributions, 1) * chart_height
+    activity_bars.append(
+        f'<rect x="{x:.2f}" y="{chart_bottom - bar_height:.2f}" '
+        f'width="{max(day_step - 0.8, 1):.2f}" height="{bar_height:.2f}" '
+        f'rx="1" fill="#7AA2F7" fill-opacity="{0.3 + 0.7 * count / max(max_daily_contributions, 1):.2f}">'
+        f'<title>{text(day["date"])}: {count} contributions</title></rect>'
+    )
+    if day["date"].endswith("-01"):
+        month = datetime.strptime(day["date"], "%Y-%m-%d").strftime("%b")
+        month_labels.append(
+            f'<text x="{x:.2f}" y="202" fill="#A9B1D6" font-size="11">{month}</text>'
+        )
+
+grid_lines = "".join(
+    f'<line x1="{chart_x}" y1="{chart_top + chart_height * fraction:.2f}" '
+    f'x2="{chart_x + chart_width}" y2="{chart_top + chart_height * fraction:.2f}" '
+    f'stroke="#2A2B3C"/>'
+    for fraction in (0, 0.5, 1)
+)
+activity_svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="GitHub contribution activity for {USERNAME} during the past 12 months">
+  <rect width="1200" height="230" rx="10" fill="#1A1B27"/>
+  <text x="40" y="32" fill="#C0CAF5" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700">Contribution Activity</text>
+  <text x="1160" y="32" text-anchor="end" fill="#A9B1D6" font-family="Segoe UI, sans-serif" font-size="12">Past 12 months</text>
+  <g>{grid_lines}</g>
+  <g>{''.join(activity_bars)}</g>
+  <g font-family="Segoe UI, sans-serif">{''.join(month_labels)}</g>
+</svg>
+'''
+
+with open("profile/contribution-activity.svg", "w", encoding="utf-8") as file:
+    file.write(activity_svg)
 
 language_colors = {
     "CSS": "#563D7C",
