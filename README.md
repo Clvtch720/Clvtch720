@@ -2,7 +2,7 @@
   <img src="./profile/header.svg" alt="Abstract dark blue and violet banner with a geometric network motif" width="100%" />
 
   <h1>Clvtch720</h1>
-  <p><strong>Full-Stack AI Engineer | AI Product Builder | Automation Developer</strong></p>
+  <p><strong>Full-Stack Engineer | AI Product Builder | Automation Developer</strong></p>
   <p>I'm a full-stack developer focused on building modern web applications, AI-powered products, and intelligent business automation solutions.</p>
   <p>
     <a href="https://github.com/Clvtch720">GitHub Profile</a>
